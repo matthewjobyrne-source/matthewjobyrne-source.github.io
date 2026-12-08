@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ponches Ponchelena | Ponche Crema Artesanal, Postres y Menú Casero en Margarita</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#FDF8F2',
+                        cream: '#F6EDE2',
+                        burgundy: '#8E2430',
+                        burgundyDark: '#6D1923',
+                        amberGold: '#D99B26',
+                        amberLight: '#F3D89E',
+                        espresso: '#2C1E16',
+                        espressoLight: '#5A4539',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom subtle artisanal textures & animations */
+        body {
+            background-color: #FDF8F2;
+            color: #2C1E16;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-serif-brand {
+            font-family: 'Playfair Display', serif;
+        }
+        .confetti-dots {
+            background-image: radial-gradient(#8E2430 1.2px, transparent 1.2px), radial-gradient(#D99B26 1.2px, #FDF8F2 1.2px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+        .card-hover {
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 28px -8px rgba(44, 30, 22, 0.12);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDF8F2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D99B26;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #8E2430;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-burgundy selection:text-ivory">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-burgundy text-ivory text-xs sm:text-sm py-2 px-4 text-center font-medium tracking-wide">
+        <span data-i18n="top_banner">✨ Pedidos frescos por encargo en Pampatar, Isla de Margarita • ¡El mejor regalo artesanal! ✨</span>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-amberGold/25 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Brand Circular Emblem + Title -->
+                <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+                    <!-- Custom SVG Badge inspired by @poncheponchelena Instagram avatar -->
+                    <div class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white border-2 border-amberGold/60 shadow-md flex items-center justify-center overflow-hidden shrink-0 group-hover:scale-105 transition-transform">
+                        <svg viewBox="0 0 120 120" class="w-full h-full">
+                            <circle cx="60" cy="60" r="58" fill="#FFFFFF"/>
+                            <!-- Decorative festive sprinkles on top/bottom matching logo -->
+                            <circle cx="35" cy="14" r="2.2" fill="#8E2430"/>
+                            <circle cx="52" cy="10" r="2" fill="#D99B26"/>
+                            <circle cx="72" cy="11" r="2.3" fill="#2E7D32"/>
+                            <circle cx="88" cy="16" r="2" fill="#8E2430"/>
+                            <circle cx="34" cy="106" r="2.2" fill="#D99B26"/>
+                            <circle cx="56" cy="110" r="2" fill="#8E2430"/>
+                            <circle cx="78" cy="107" r="2.2" fill="#2E7D32"/>
+                            <!-- Top text -->
+                            <text x="60" y="30" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="6.8" font-weight="700" fill="#5A4539" letter-spacing="0.6">PONCHE CREMA</text>
+                            <text x="60" y="39" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="6.8" font-weight="700" fill="#5A4539" letter-spacing="0.6">ARTESANAL</text>
+                            <!-- Center Brand Wordmark -->
+                            <text x="60" y="66" text-anchor="middle" font-family="Playfair Display, serif" font-size="14.5" font-weight="700" fill="#8E2430" letter-spacing="0.4">PONCHELENA</text>
+                            <!-- Decorative gold line -->
+                            <line x1="26" y1="74" x2="94" y2="74" stroke="#D99B26" stroke-width="1.2"/>
+                            <!-- Bottom By Elsa -->
+                            <text x="60" y="90" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="7.5" font-weight="600" fill="#5A4539" letter-spacing="1">BY ELSA</text>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-serif text-lg sm:text-xl font-bold text-burgundy leading-tight">Ponches Ponchelena</span>
+                        <span class="block text-xs text-espressoLight font-medium">By Elsa Bonilla • Margarita</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-espresso">
+                    <a href="#inicio" class="hover:text-burgundy transition-colors" data-i18n="nav_home">Inicio</a>
+                    <a href="#productos" class="hover:text-burgundy transition-colors" data-i18n="nav_products">Nuestros Productos</a>
+                    <a href="#historia" class="hover:text-burgundy transition-colors" data-i18n="nav_about">Sobre Ponchelena</a>
+                    <a href="#como-pedir" class="hover:text-burgundy transition-colors" data-i18n="nav_how">Cómo Pedir</a>
+                    <a href="#contacto" class="hover:text-burgundy transition-colors" data-i18n="nav_contact">Contacto</a>
+                </nav>
+
+                <!-- Right Controls: Language Switcher, Cart Badge & WhatsApp CTA -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- Bilingual ES / EN Switcher -->
+                    <button id="langToggle" onclick="toggleLanguage()" aria-label="Cambiar idioma / Switch language"
+                        class="flex items-center gap-1.5 px-3 py-2 rounded-full border border-amberGold/50 bg-cream/80 hover:bg-amberGold/20 text-xs font-bold text-espresso transition-colors cursor-pointer">
+                        <i class="fa-solid fa-globe text-burgundy"></i>
+                        <span id="langLabel">ES / EN</span>
+                    </button>
+
+                    <!-- Floating/Header Order Bag Counter Button -->
+                    <button onclick="scrollToOrder()" class="relative p-2.5 rounded-full bg-cream hover:bg-amberGold/25 text-burgundy border border-amberGold/40 transition-colors cursor-pointer" aria-label="Ver pedido">
+                        <i class="fa-solid fa-bag-shopping text-base"></i>
+                        <span id="headerCartCount" class="absolute -top-1 -right-1 bg-burgundy text-ivory text-[11px] font-bold w-5 h-5 rounded-full flex items-center justify-center shadow">0</span>
+                    </button>
+
+                    <!-- Direct WhatsApp CTA -->
+                    <a href="https://wa.me/584149955234?text=Hola%20Elsa%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido%20en%20Ponches%20Ponchelena" target="_blank" rel="noopener noreferrer"
+                        class="hidden sm:inline-flex items-center gap-2 bg-burgundy hover:bg-burgundyDark text-ivory text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-full shadow-md hover:shadow-lg transition-all">
+                        <i class="fa-brands fa-whatsapp text-base text-amberLight"></i>
+                        <span data-i18n="nav_cta">Pedir por WhatsApp</span>
+                    </a>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-espresso hover:bg-cream transition-colors" aria-label="Menú">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-ivory border-t border-amberGold/25 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#inicio" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-espresso hover:bg-cream" data-i18n="nav_home">Inicio</a>
+            <a href="#productos" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-espresso hover:bg-cream" data-i18n="nav_products">Nuestros Productos</a>
+            <a href="#historia" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-espresso hover:bg-cream" data-i18n="nav_about">Sobre Ponchelena</a>
+            <a href="#como-pedir" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-espresso hover:bg-cream" data-i18n="nav_how">Cómo Pedir</a>
+            <a href="#contacto" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl font-semibold text-espresso hover:bg-cream" data-i18n="nav_contact">Contacto</a>
+            <div class="pt-2">
+                <a href="https://wa.me/584149955234?text=Hola%20Elsa%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido%20en%20Ponches%20Ponchelena" target="_blank" rel="noopener noreferrer"
+                    class="flex items-center justify-center gap-2 w-full bg-burgundy text-ivory font-semibold py-3 rounded-full shadow">
+                    <i class="fa-brands fa-whatsapp text-lg text-amberLight"></i>
+                    <span data-i18n="nav_cta">Pedir por WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="inicio" class="relative overflow-hidden py-12 sm:py-20 lg:py-24">
+        <!-- Subtle decorative background circles -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-amberGold/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-burgundy/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Left Copy Column -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cream border border-amberGold/40 text-burgundy text-xs sm:text-sm font-semibold shadow-sm">
+                        <i class="fa-solid fa-location-dot text-amberGold"></i>
+                        <span data-i18n="hero_badge">Pampatar, Isla de Margarita • Hecho por Elsa Bonilla</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-espresso leading-[1.15] tracking-tight" data-i18n="hero_title">
+                        El auténtico sabor <span class="text-burgundy italic">artesanal</span> de Margarita
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-espressoLight max-w-2xl mx-auto lg:mx-0 leading-relaxed" data-i18n="hero_subtitle">
+                        Descubre la tradición venezolana hecha en casa con amor: nuestro cremoso <strong>Ponche Crema Artesanal</strong>, irresistibles <strong>postres caseros</strong> y un delicioso <strong>menú casero</strong> preparado fresco por encargo.
+                    </p>
+
+                    <!-- Hero CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="https://wa.me/584149955234?text=Hola%20Elsa%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20de%20Ponches%20Ponchelena%20y%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener noreferrer"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-burgundy hover:bg-burgundyDark text-ivory font-semibold px-7 py-4 rounded-full shadow-lg hover:shadow-xl transition-all text-base">
+                            <i class="fa-brands fa-whatsapp text-xl text-amberLight"></i>
+                            <span data-i18n="hero_cta_primary">¡Haz tu pedido aquí!</span>
+                        </a>
+
+                        <a href="#productos"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-cream text-espresso border-2 border-amberGold/60 font-semibold px-7 py-3.5 rounded-full transition-all text-base">
+                            <i class="fa-solid fa-utensils text-burgundy"></i>
+                            <span data-i18n="hero_cta_secondary">Armar mi pedido</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust & Highlights Strip -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-amberGold/25 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-serif text-xl sm:text-2xl font-bold text-burgundy">100%</p>
+                            <p class="text-xs sm:text-sm text-espressoLight" data-i18n="stat_1">Receta Artesanal</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-xl sm:text-2xl font-bold text-burgundy">Fresco</p>
+                            <p class="text-xs sm:text-sm text-espressoLight" data-i18n="stat_2">Hecho por Encargo</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-xl sm:text-2xl font-bold text-burgundy">Margarita</p>
+                            <p class="text-xs sm:text-sm text-espressoLight" data-i18n="stat_3">Entregas en la Isla</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Visual Showcase Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md">
+                        <!-- Decorative gold frame offset -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-burgundy/20 to-amberGold/30 rounded-3xl transform rotate-3 scale-102"></div>
+                        
+                        <div class="relative bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-amberGold/40 space-y-6">
+                            <!-- Artisanal Bottle & Dessert Illustration Header -->
+                            <div class="rounded-2xl bg-gradient-to-br from-cream via-ivory to-amberLight/30 p-6 text-center border border-amberGold/30 relative overflow-hidden">
+                                <div class="confetti-dots absolute inset-0 opacity-25"></div>
+                                <div class="relative z-10 flex flex-col items-center">
+                                    <!-- Custom SVG Artisanal Ponche Crema Bottle & Glass -->
+                                    <svg viewBox="0 0 180 150" class="w-40 h-32 drop-shadow-md">
+                                        <!-- Bottle -->
+                                        <rect x="64" y="14" width="18" height="14" rx="3" fill="#8E2430"/>
+                                        <rect x="62" y="26" width="22" height="6" rx="2" fill="#D99B26"/>
+                                        <path d="M65 32 L65 48 C65 54 50 60 50 74 L50 132 C50 138 54 142 60 142 L86 142 C92 142 96 138 96 132 L96 74 C96 60 81 54 81 48 L81 32 Z" fill="#F8E7CD" stroke="#D99B26" stroke-width="2.5"/>
+                                        <!-- Bottle Label -->
+                                        <rect x="54" y="76" width="38" height="44" rx="6" fill="#FFFFFF" stroke="#8E2430" stroke-width="1.5"/>
+                                        <text x="73" y="93" text-anchor="middle" font-family="Playfair Display, serif" font-size="6.5" font-weight="700" fill="#8E2430">PONCHELENA</text>
+                                        <line x1="60" y1="98" x2="86" y2="98" stroke="#D99B26" stroke-width="1"/>
+                                        <text x="73" y="108" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="4.8" font-weight="600" fill="#5A4539">ARTESANAL</text>
+                                        <!-- Ribbon bow -->
+                                        <path d="M62 46 Q50 38 54 52 Q62 50 65 46" fill="#8E2430"/>
+                                        <path d="M84 46 Q96 38 92 52 Q84 50 81 46" fill="#8E2430"/>
+                                        <!-- Glass of Ponche with Cinnamon Stick -->
+                                        <path d="M112 96 L116 136 C116 140 120 142 124 142 L136 142 C140 142 144 140 144 136 L148 96 Z" fill="#FFFDF9" stroke="#D99B26" stroke-width="2"/>
+                                        <path d="M114 106 L146 106 L143 135 C143 138 140 140 136 140 L124 140 C120 140 117 138 117 135 Z" fill="#F5DFBA"/>
+                                        <!-- Cinnamon stick -->
+                                        <rect x="134" y="84" width="5" height="32" rx="2" transform="rotate(20 134 84)" fill="#7B3F00"/>
+                                        <!-- Star anise / nutmeg sparkle -->
+                                        <circle cx="126" cy="105" r="2" fill="#8E2430"/>
+                                    </svg>
+                                    <span class="mt-2 inline-block px-3 py-1 rounded-full bg-burgundy text-ivory text-xs font-bold tracking-wider uppercase" data-i18n="card_tag">Edición Especial & Regalos</span>
+                                </div>
+                            </div>
+
+                            <!-- 3 Specialties Quick Preview -->
+                            <div class="space-y-3">
+                                <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-ivory border border-amberGold/25">
+                                    <span class="text-2xl">🎄</span>
+                                    <div>
+                                        <h3 class="font-serif font-bold text-espresso text-base" data-i18n="spec_1_title">Ponche Crema Artesanal</h3>
+                                        <p class="text-xs text-espressoLight" data-i18n="spec_1_desc">Cremoso, suave y con el toque secreto de Elsa.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-ivory border border-amberGold/25">
+                                    <span class="text-2xl">🍮</span>
+                                    <div>
+                                        <h3 class="font-serif font-bold text-espresso text-base" data-i18n="spec_2_title">Postres Caseros</h3>
+                                        <p class="text-xs text-espressoLight" data-i18n="spec_2_desc">Cheesecake de frutos rojos, Pie de limón, Quesillo y más.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-ivory border border-amberGold/25">
+                                    <span class="text-2xl">🍲</span>
+                                    <div>
+                                        <h3 class="font-serif font-bold text-espresso text-base" data-i18n="spec_3_title">Menú Casero</h3>
+                                        <p class="text-xs text-espressoLight" data-i18n="spec_3_desc">Platos salados tradicionales recién hechos en Pampatar.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Interactive Product Showcase & WhatsApp Order Builder -->
+    <section id="productos" class="py-16 sm:py-24 bg-cream/60 border-y border-amberGold/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-burgundy" data-i18n="menu_kicker">Catálogo & Pedidos</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-espresso" data-i18n="menu_title">Nuestros Productos Artesanales</h2>
+                <p class="text-sm sm:text-base text-espressoLight" data-i18n="menu_subtitle">
+                    Selecciona tus favoritos y arma tu pedido fácilmente. Al finalizar, envíalo directo a nuestro WhatsApp para confirmar disponibilidad, presentaciones y precios del día.
+                </p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-4 mb-10">
+                <button onclick="filterCategory('all')" id="tab-all"
+                    class="category-tab active px-5 py-2.5 rounded-full text-sm font-semibold transition-all cursor-pointer bg-burgundy text-ivory shadow">
+                    <span data-i18n="tab_all">Todos (10)</span>
+                </button>
+                <button onclick="filterCategory('ponche')" id="tab-ponche"
+                    class="category-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all cursor-pointer bg-white text-espresso hover:bg-amberGold/20 border border-amberGold/40">
+                    🎄 <span data-i18n="tab_ponche">Ponche Crema</span>
+                </button>
+                <button onclick="filterCategory('postres')" id="tab-postres"
+                    class="category-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all cursor-pointer bg-white text-espresso hover:bg-amberGold/20 border border-amberGold/40">
+                    🍮 <span data-i18n="tab_postres">Postres Caseros</span>
+                </button>
+                <button onclick="filterCategory('menu')" id="tab-menu"
+                    class="category-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all cursor-pointer bg-white text-espresso hover:bg-amberGold/20 border border-amberGold/40">
+                    🍲 <span data-i18n="tab_menu">Menú Casero</span>
+                </button>
+            </div>
+
+            <!-- Main Grid: Product Cards (Left 8 cols) + Sticky Order Builder (Right 4 cols) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Product Grid -->
+                <div id="productGrid" class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Products injected dynamically by JS for seamless ES/EN switching & cart interaction -->
+                </div>
+
+                <!-- Interactive "Arma tu Pedido" (Order Builder) Sidebar -->
+                <div id="orderBuilder" class="lg:col-span-4 lg:sticky lg:top-24 bg-white rounded-3xl p-6 sm:p-7 shadow-xl border-2 border-amberGold/50">
+                    <div class="flex items-center justify-between pb-4 border-b border-amberGold/25">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-10 h-10 rounded-full bg-burgundy/10 text-burgundy flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </span>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-espresso" data-i18n="cart_title">Arma tu Pedido</h3>
+                                <p class="text-xs text-espressoLight" data-i18n="cart_subtitle">Listo para enviar por WhatsApp</p>
+                            </div>
+                        </div>
+                        <button onclick="clearCart()" id="clearCartBtn" class="hidden text-xs font-semibold text-burgundy hover:underline cursor-pointer" data-i18n="cart_clear">
+                            Vaciar
+                        </button>
+                    </div>
+
+                    <!-- Cart Items List -->
+                    <div id="cartItemsContainer" class="py-5 space-y-3 max-h-72 overflow-y-auto">
+                        <!-- Empty state shown initially -->
+                        <div class="text-center py-6 px-3 bg-ivory rounded-2xl border border-dashed border-amberGold/50">
+                            <p class="text-2xl mb-2">✨</p>
+                            <p class="text-sm font-medium text-espresso" data-i18n="cart_empty_title">Tu cesta está vacía</p>
+                            <p class="text-xs text-espressoLight mt-1" data-i18n="cart_empty_desc">Agrega botellas de Ponche Crema, postres o platos caseros para armar tu mensaje.</p>
+                        </div>
+                    </div>
+
+                    <!-- Customer Details & Delivery Preference -->
+                    <div class="space-y-3 pt-3 border-t border-amberGold/25">
+                        <div>
+                            <label for="customerName" class="block text-xs font-semibold text-espresso mb-1" data-i18n="cart_name_label">Tu Nombre (Opcional)</label>
+                            <input type="text" id="customerName" placeholder="Ej. María González"
+                                class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-amberGold/40 text-sm text-espresso focus:outline-none focus:border-burgundy">
+                        </div>
+
+                        <div>
+                            <label for="deliveryZone" class="block text-xs font-semibold text-espresso mb-1" data-i18n="cart_zone_label">Modalidad / Zona en Margarita</label>
+                            <select id="deliveryZone"
+                                class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-amberGold/40 text-sm text-espresso focus:outline-none focus:border-burgundy">
+                                <option value="Retiro en Pampatar" data-i18n="zone_pickup">Retiro personal en Pampatar</option>
+                                <option value="Delivery Pampatar / Maneiro" data-i18n="zone_pampatar">Delivery Pampatar / Maneiro</option>
+                                <option value="Delivery Porlamar / Mariño" data-i18n="zone_porlamar">Delivery Porlamar / Mariño</option>
+                                <option value="Delivery otra zona de Margarita" data-i18n="zone_other">Delivery otra zona de Margarita</option>
+                                <option value="Regalo / Envío sorpresa" data-i18n="zone_gift">Envío como Regalo Sorpresa 🎁</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="orderNotes" class="block text-xs font-semibold text-espresso mb-1" data-i18n="cart_notes_label">Notas o dedicatoria especial</label>
+                            <textarea id="orderNotes" rows="2" placeholder="Ej. Para cumpleaños, tarjeta de regalo, fecha deseada..."
+                                class="w-full px-3.5 py-2 rounded-xl bg-ivory border border-amberGold/40 text-sm text-espresso focus:outline-none focus:border-burgundy resize-none"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Price Consultation Note -->
+                    <div class="mt-4 p-3 rounded-xl bg-amberLight/25 border border-amberGold/40 flex items-start gap-2.5">
+                        <i class="fa-solid fa-circle-info text-burgundy mt-0.5 text-sm"></i>
+                        <p class="text-xs text-espresso leading-relaxed" data-i18n="cart_price_note">
+                            <strong>Precios y presentaciones:</strong> Al enviar tu pedido, Elsa te confirmará el monto total, presentaciones disponibles y datos de pago al instante por WhatsApp.
+                        </p>
+                    </div>
+
+                    <!-- Send to WhatsApp Button -->
+                    <button onclick="sendOrderToWhatsApp()"
+                        class="mt-5 w-full flex items-center justify-center gap-2.5 bg-burgundy hover:bg-burgundyDark text-ivory font-bold py-3.5 px-5 rounded-full shadow-lg hover:shadow-xl transition-all cursor-pointer text-sm sm:text-base">
+                        <i class="fa-brands fa-whatsapp text-xl text-amberLight"></i>
+                        <span data-i18n="cart_send_btn">Enviar Pedido por WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Sobre Ponchelena (About Elsa Bonilla & Pampatar) -->
+    <section id="historia" class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl p-8 sm:p-12 lg:p-16 shadow-xl border border-amberGold/30 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <!-- Left Story Column -->
+                <div class="lg:col-span-7 space-y-5">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-burgundy/10 text-burgundy text-xs font-bold uppercase tracking-wider" data-i18n="about_kicker">
+                        Nuestra Historia • Pampatar
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-espresso leading-tight" data-i18n="about_title">
+                        Tradición venezolana y cariño en cada botella, por <span class="text-burgundy italic">Elsa Bonilla</span>
+                    </h2>
+                    <p class="text-espressoLight leading-relaxed text-sm sm:text-base" data-i18n="about_p1">
+                        En el corazón de <strong>Pampatar, Isla de Margarita</strong>, nace <strong>Ponches Ponchelena</strong> con una misión sencilla pero llena de sabor: compartir recetas artesanales elaboradas como en casa, con ingredientes seleccionados y dedicación en cada detalle.
+                    </p>
+                    <p class="text-espressoLight leading-relaxed text-sm sm:text-base" data-i18n="about_p2">
+                        Ya sea para brindar en Navidad, celebrar un cumpleaños con <em>"el mejor regalo"</em>, endulzar una tarde con un trozo de cheesecake o resolver el almuerzo con un plato casero recién preparado, cada encargo se elabora fresco especialmente para ti.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3">
+                        <div class="flex items-start gap-3">
+                            <div class="w-9 h-9 rounded-xl bg-amberGold/20 text-burgundy flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-gift"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-espresso text-sm" data-i18n="about_feat1_t">Ideal para Regalar</h4>
+                                <p class="text-xs text-espressoLight" data-i18n="about_feat1_d">Presentaciones lindas y listas para sorprender en cumpleaños y fechas especiales.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-9 h-9 rounded-xl bg-amberGold/20 text-burgundy flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-espresso text-sm" data-i18n="about_feat2_t">Producción Artesanal</h4>
+                                <p class="text-xs text-espressoLight" data-i18n="about_feat2_d">Sin conservantes artificiales; sabor auténtico hecho en lotes pequeños.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Feature Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-gradient-to-br from-burgundy to-burgundyDark text-ivory rounded-3xl p-8 shadow-lg relative overflow-hidden">
+                        <div class="absolute -right-8 -bottom-8 w-40 h-40 rounded-full bg-amberGold/20 pointer-events-none"></div>
+                        <i class="fa-solid fa-quote-left text-3xl text-amberLight/70 mb-4 block"></i>
+                        <blockquote class="font-serif text-xl sm:text-2xl italic leading-relaxed mb-6" data-i18n="about_quote">
+                            "El mejor regalo es compartir un sabor hecho con amor. Cada ponche y cada postre sale de mi cocina en Pampatar pensado para celebrar en familia."
+                        </blockquote>
+                        <div class="flex items-center gap-3 pt-4 border-t border-ivory/20">
+                            <div class="w-11 h-11 rounded-full bg-ivory text-burgundy font-serif font-bold flex items-center justify-center text-lg">
+                                EB
+                            </div>
+                            <div>
+                                <p class="font-bold text-base">Elsa Bonilla</p>
+                                <p class="text-xs text-amberLight">Fundadora • @poncheponchelena</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Cómo Pedir, Presentaciones y Métodos de Pago (Matching IG Highlights) -->
+    <section id="como-pedir" class="py-16 sm:py-24 bg-cream/70 border-t border-amberGold/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-burgundy" data-i18n="info_kicker">Información Útil</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-espresso" data-i18n="info_title">Presentaciones, Pagos y Entregas</h2>
+                <p class="text-sm sm:text-base text-espressoLight" data-i18n="info_subtitle">
+                    Todo lo que necesitas saber para recibir tus pedidos de Ponches Ponchelena en Margarita o enviar un detalle desde el exterior.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Highlight 1: Presentaciones -->
+                <div class="bg-white rounded-3xl p-7 shadow-md border border-amberGold/30 card-hover">
+                    <div class="w-14 h-14 rounded-2xl bg-amberGold/20 text-burgundy flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-wine-bottle"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-espresso mb-3" data-i18n="hl1_title">Presentaciones</h3>
+                    <p class="text-sm text-espressoLight leading-relaxed mb-4" data-i18n="hl1_desc">
+                        Contamos con diversas presentaciones adaptadas a cada ocasión:
+                    </p>
+                    <ul class="space-y-2 text-sm text-espresso">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span data-i18n="hl1_li1">Botella Clásica 750 ml</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span data-i18n="hl1_li2">Botella Edición Regalo con lazo/caja</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span data-i18n="hl1_li3">Mini botellas / Detalles para eventos</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span data-i18n="hl1_li4">Porciones individuales y tortas completas</span></li>
+                    </ul>
+                </div>
+
+                <!-- Highlight 2: Métodos de Pago -->
+                <div class="bg-white rounded-3xl p-7 shadow-md border border-amberGold/30 card-hover">
+                    <div class="w-14 h-14 rounded-2xl bg-amberGold/20 text-burgundy flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-espresso mb-3" data-i18n="hl2_title">Métodos de Pago</h3>
+                    <p class="text-sm text-espressoLight leading-relaxed mb-4" data-i18n="hl2_desc">
+                        Facilitamos tu compra tanto si estás en Venezuela como si deseas enviar un regalo desde el extranjero:
+                    </p>
+                    <ul class="space-y-2 text-sm text-espresso">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span>Pago Móvil Interbancario</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span data-i18n="hl2_li2">Transferencia Bancaria Nacional</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span data-i18n="hl2_li3">Efectivo / Divisas ($)</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span data-i18n="hl2_li4">Zelle (consultar disponibilidad por WhatsApp)</span></li>
+                    </ul>
+                </div>
+
+                <!-- Highlight 3: Entregas en Margarita -->
+                <div class="bg-white rounded-3xl p-7 shadow-md border border-amberGold/30 card-hover">
+                    <div class="w-14 h-14 rounded-2xl bg-amberGold/20 text-burgundy flex items-center justify-center text-2xl mb-5">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-espresso mb-3" data-i18n="hl3_title">Entregas y Retiros</h3>
+                    <p class="text-sm text-espressoLight leading-relaxed mb-4" data-i18n="hl3_desc">
+                        Trabajamos bajo pedido para garantizar frescura máxima en cada entrega:
+                    </p>
+                    <ul class="space-y-2 text-sm text-espresso">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span data-i18n="hl3_li1">Pick-up coordinado en Pampatar</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span data-i18n="hl3_li2">Servicio de Delivery en Isla de Margarita</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span data-i18n="hl3_li3">Entregas sorpresa para cumpleaños y fechas especiales</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amberGold"></i> <span data-i18n="hl3_li4">Encargos para reuniones y eventos</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Footer & Direct Contact -->
+    <footer id="contacto" class="bg-espresso text-ivory pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-ivory/15">
+                
+                <!-- Brand Col -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-full bg-ivory text-burgundy font-serif font-bold flex items-center justify-center text-xl border-2 border-amberGold">
+                            P
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-2xl font-bold text-ivory">Ponches Ponchelena</h3>
+                            <p class="text-xs text-amberLight">By Elsa Bonilla • Pampatar, Margarita</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-ivory/80 leading-relaxed max-w-md" data-i18n="footer_desc">
+                        Ponche Crema Artesanal, Postres Caseros y Menú Casero preparados con dedicación en Pampatar, Isla de Margarita, Venezuela.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="https://wa.me/584149955234" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 bg-burgundy hover:bg-burgundyDark text-ivory text-sm font-semibold px-5 py-2.5 rounded-full transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg text-amberLight"></i>
+                            <span>+58 414-9955234</span>
+                        </a>
+                        <a href="https://instagram.com/poncheponchelena" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 bg-ivory/10 hover:bg-ivory/20 text-ivory text-sm font-semibold px-4 py-2.5 rounded-full transition-colors">
+                            <i class="fa-brands fa-instagram text-lg text-amberLight"></i>
+                            <span>@poncheponchelena</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="font-serif text-lg font-bold text-amberLight" data-i18n="footer_links_title">Explorar</h4>
+                    <ul class="space-y-2 text-sm text-ivory/80">
+                        <li><a href="#inicio" class="hover:text-amberLight transition-colors" data-i18n="nav_home">Inicio</a></li>
+                        <li><a href="#productos" class="hover:text-amberLight transition-colors" data-i18n="nav_products">Nuestros Productos</a></li>
+                        <li><a href="#historia" class="hover:text-amberLight transition-colors" data-i18n="nav_about">Sobre Ponchelena</a></li>
+                        <li><a href="#como-pedir" class="hover:text-amberLight transition-colors" data-i18n="nav_how">Cómo Pedir</a></li>
+                    </ul>
+                </div>
+
+                <!-- Location & Direct Info -->
+                <div class="md:col-span-4 space-y-3">
+                    <h4 class="font-serif text-lg font-bold text-amberLight" data-i18n="footer_contact_title">Contacto Directo</h4>
+                    <ul class="space-y-3 text-sm text-ivory/85">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-amberGold mt-1"></i>
+                            <span>Pampatar, Municipio Maneiro, Isla de Margarita, Estado Nueva Esparta, Venezuela.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-amberGold"></i>
+                            <a href="https://wa.me/584149955234" target="_blank" rel="noopener noreferrer" class="hover:underline">wa.me/584149955234</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-instagram text-amberGold"></i>
+                            <a href="https://instagram.com/poncheponchelena" target="_blank" rel="noopener noreferrer" class="hover:underline">@poncheponchelena</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/60">
+                <p>© <span id="year"></span> Ponches Ponchelena by Elsa Bonilla. <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
+                <p data-i18n="footer_made">Hecho con cariño en Pampatar, Margarita 🇻🇪</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Banner (No alert() used) -->
+    <div id="toastNotification" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-espresso text-ivory px-5 py-3.5 rounded-2xl shadow-2xl border border-amberGold/50 flex items-center gap-3 text-sm font-medium">
+            <i class="fa-solid fa-circle-check text-amberGold text-lg"></i>
+            <span id="toastMessage">Producto agregado al pedido</span>
+        </div>
+    </div>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Current language state ('es' or 'en')
+        let currentLang = 'es';
+        let activeCategory = 'all';
+        let cart = [];
+
+        // Bilingual Translations Dictionary
+        const translations = {
+            es: {
+                top_banner: "✨ Pedidos frescos por encargo en Pampatar, Isla de Margarita • ¡El mejor regalo artesanal! ✨",
+                nav_home: "Inicio",
+                nav_products: "Nuestros Productos",
+                nav_about: "Sobre Ponchelena",
+                nav_how: "Cómo Pedir",
+                nav_contact: "Contacto",
+                nav_cta: "Pedir por WhatsApp",
+                hero_badge: "Pampatar, Isla de Margarita • Hecho por Elsa Bonilla",
+                hero_title: 'El auténtico sabor <span class="text-burgundy italic">artesanal</span> de Margarita',
+                hero_subtitle: 'Descubre la tradición venezolana hecha en casa con amor: nuestro cremoso <strong>Ponche Crema Artesanal</strong>, irresistibles <strong>postres caseros</strong> y un delicioso <strong>menú casero</strong> preparado fresco por encargo.',
+                hero_cta_primary: "¡Haz tu pedido aquí!",
+                hero_cta_secondary: "Armar mi pedido",
+                stat_1: "Receta Artesanal",
+                stat_2: "Hecho por Encargo",
+                stat_3: "Entregas en la Isla",
+                card_tag: "Edición Especial & Regalos",
+                spec_1_title: "Ponche Crema Artesanal",
+                spec_1_desc: "Cremoso, suave y con el toque secreto de Elsa.",
+                spec_2_title: "Postres Caseros",
+                spec_2_desc: "Cheesecake de frutos rojos, Pie de limón, Quesillo y más.",
+                spec_3_title: "Menú Casero",
+                spec_3_desc: "Platos salados tradicionales recién hechos en Pampatar.",
+                menu_kicker: "Catálogo & Pedidos",
+                menu_title: "Nuestros Productos Artesanales",
+                menu_subtitle: "Selecciona tus favoritos y arma tu pedido fácilmente. Al finalizar, envíalo directo a nuestro WhatsApp para confirmar disponibilidad, presentaciones y precios del día.",
+                tab_all: "Todos (10)",
+                tab_ponche: "Ponche Crema",
+                tab_postres: "Postres Caseros",
+                tab_menu: "Menú Casero",
+                cart_title: "Arma tu Pedido",
+                cart_subtitle: "Listo para enviar por WhatsApp",
+                cart_clear: "Vaciar",
+                cart_empty_title: "Tu cesta está vacía",
+                cart_empty_desc: "Agrega botellas de Ponche Crema, postres o platos caseros para armar tu mensaje.",
+                cart_name_label: "Tu Nombre (Opcional)",
+                cart_zone_label: "Modalidad / Zona en Margarita",
+                zone_pickup: "Retiro personal en Pampatar",
+                zone_pampatar: "Delivery Pampatar / Maneiro",
+                zone_porlamar: "Delivery Porlamar / Mariño",
+                zone_other: "Delivery otra zona de Margarita",
+                zone_gift: "Envío como Regalo Sorpresa 🎁",
+                cart_notes_label: "Notas o dedicatoria especial",
+                cart_price_note: "<strong>Precios y presentaciones:</strong> Al enviar tu pedido, Elsa te confirmará el monto total, presentaciones disponibles y datos de pago al instante por WhatsApp.",
+                cart_send_btn: "Enviar Pedido por WhatsApp",
+                about_kicker: "Nuestra Historia • Pampatar",
+                about_title: 'Tradición venezolana y cariño en cada botella, por <span class="text-burgundy italic">Elsa Bonilla</span>',
+                about_p1: 'En el corazón de <strong>Pampatar, Isla de Margarita</strong>, nace <strong>Ponches Ponchelena</strong> con una misión sencilla pero llena de sabor: compartir recetas artesanales elaboradas como en casa, con ingredientes seleccionados y dedicación en cada detalle.',
+                about_p2: 'Ya sea para brindar en Navidad, celebrar un cumpleaños con <em>"el mejor regalo"</em>, endulzar una tarde con un trozo de cheesecake o resolver el almuerzo con un plato casero recién preparado, cada encargo se elabora fresco especialmente para ti.',
+                about_feat1_t: "Ideal para Regalar",
+                about_feat1_d: "Presentaciones lindas y listas para sorprender en cumpleaños y fechas especiales.",
+                about_feat2_t: "Producción Artesanal",
+                about_feat2_d: "Sin conservantes artificiales; sabor auténtico hecho en lotes pequeños.",
+                about_quote: '"El mejor regalo es compartir un sabor hecho con amor. Cada ponche y cada postre sale de mi cocina en Pampatar pensado para celebrar en familia."',
+                info_kicker: "Información Útil",
+                info_title: "Presentaciones, Pagos y Entregas",
+                info_subtitle: "Todo lo que necesitas saber para recibir tus pedidos de Ponches Ponchelena en Margarita o enviar un detalle desde el exterior.",
+                hl1_title: "Presentaciones",
+                hl1_desc: "Contamos con diversas presentaciones adaptadas a cada ocasión:",
+                hl1_li1: "Botella Clásica 750 ml",
+                hl1_li2: "Botella Edición Regalo con lazo/caja",
+                hl1_li3: "Mini botellas / Detalles para eventos",
+                hl1_li4: "Porciones individuales y tortas completas",
+                hl2_title: "Métodos de Pago",
+                hl2_desc: "Facilitamos tu compra tanto si estás en Venezuela como si deseas enviar un regalo desde el extranjero:",
+                hl2_li2: "Transferencia Bancaria Nacional",
+                hl2_li3: "Efectivo / Divisas ($)",
+                hl2_li4: "Zelle (consultar disponibilidad por WhatsApp)",
+                hl3_title: "Entregas y Retiros",
+                hl3_desc: "Trabajamos bajo pedido para garantizar frescura máxima en cada entrega:",
+                hl3_li1: "Pick-up coordinado en Pampatar",
+                hl3_li2: "Servicio de Delivery en Isla de Margarita",
+                hl3_li3: "Entregas sorpresa para cumpleaños y fechas especiales",
+                hl3_li4: "Encargos para reuniones y eventos",
+                footer_desc: "Ponche Crema Artesanal, Postres Caseros y Menú Casero preparados con dedicación en Pampatar, Isla de Margarita, Venezuela.",
+                footer_links_title: "Explorar",
+                footer_contact_title: "Contacto Directo",
+                footer_rights: "Todos los derechos reservados.",
+                footer_made: "Hecho con cariño en Pampatar, Margarita 🇻🇪",
+                add_btn: "Agregar al pedido",
+                consult_price: "Consultar precio",
+                toast_added: "Agregado a tu pedido",
+                toast_empty_warn: "Agrega al menos un producto o escribe tu consulta para enviar."
+            },
+            en: {
+                top_banner: "✨ Fresh made-to-order treats in Pampatar, Margarita Island • The finest artisanal gift! ✨",
+                nav_home: "Home",
+                nav_products: "Our Products",
+                nav_about: "About Ponchelena",
+                nav_how: "How to Order",
+                nav_contact: "Contact",
+                nav_cta: "Order via WhatsApp",
+                hero_badge: "Pampatar, Margarita Island • Crafted by Elsa Bonilla",
+                hero_title: 'The authentic <span class="text-burgundy italic">artisanal</span> taste of Margarita',
+                hero_subtitle: 'Experience Venezuelan homemade tradition crafted with love: our velvety <strong>Artisanal Ponche Crema</strong>, irresistible <strong>homemade desserts</strong>, and savory <strong>home-cooked dishes</strong> prepared fresh to order.',
+                hero_cta_primary: "Place your order here!",
+                hero_cta_secondary: "Build my order",
+                stat_1: "Artisanal Recipe",
+                stat_2: "Made to Order",
+                stat_3: "Island-wide Delivery",
+                card_tag: "Special Edition & Gifts",
+                spec_1_title: "Artisanal Ponche Crema",
+                spec_1_desc: "Creamy, smooth, and made with Elsa's signature touch.",
+                spec_2_title: "Homemade Desserts",
+                spec_2_desc: "Berry Cheesecake, Key Lime Pie, Venezuelan Quesillo & more.",
+                spec_3_title: "Home-Cooked Menu",
+                spec_3_desc: "Traditional savory comfort dishes freshly made in Pampatar.",
+                menu_kicker: "Catalog & Order Builder",
+                menu_title: "Our Artisanal Creations",
+                menu_subtitle: "Select your favorites and easily build your order. When ready, send it straight to our WhatsApp to confirm availability, bottle sizes, and today's pricing.",
+                tab_all: "All (10)",
+                tab_ponche: "Ponche Crema",
+                tab_postres: "Homemade Desserts",
+                tab_menu: "Home-Cooked Menu",
+                cart_title: "Build Your Order",
+                cart_subtitle: "Ready to send via WhatsApp",
+                cart_clear: "Clear",
+                cart_empty_title: "Your basket is empty",
+                cart_empty_desc: "Add Ponche Crema bottles, desserts, or savory dishes to build your order message.",
+                cart_name_label: "Your Name (Optional)",
+                cart_zone_label: "Pickup / Delivery Area in Margarita",
+                zone_pickup: "Personal Pickup in Pampatar",
+                zone_pampatar: "Delivery Pampatar / Maneiro",
+                zone_porlamar: "Delivery Porlamar / Mariño",
+                zone_other: "Delivery other area in Margarita",
+                zone_gift: "Send as a Surprise Gift 🎁",
+                cart_notes_label: "Special notes or gift message",
+                cart_price_note: "<strong>Pricing & presentations:</strong> Upon sending your order, Elsa will immediately confirm the total price, available sizes, and payment details on WhatsApp.",
+                cart_send_btn: "Send Order on WhatsApp",
+                about_kicker: "Our Story • Pampatar",
+                about_title: 'Venezuelan tradition & warmth in every bottle, by <span class="text-burgundy italic">Elsa Bonilla</span>',
+                about_p1: 'In the heart of <strong>Pampatar, Margarita Island</strong>, <strong>Ponches Ponchelena</strong> was born with a simple, flavorful mission: sharing handcrafted recipes made just like home, using carefully selected ingredients and attention to every detail.',
+                about_p2: 'Whether toasting for the holidays, celebrating a birthday with <em>"the best gift"</em>, sweetening your afternoon with a slice of cheesecake, or enjoying a freshly cooked homemade meal, every order is prepared fresh just for you.',
+                about_feat1_t: "Perfect for Gifting",
+                about_feat1_d: "Beautiful gift presentations ready to surprise loved ones on birthdays and holidays.",
+                about_feat2_t: "Small-Batch Craft",
+                about_feat2_d: "No artificial preservatives; authentic homemade flavor crafted in small batches.",
+                about_quote: '"The best gift is sharing a flavor made with love. Every bottle of ponche and every dessert leaves my kitchen in Pampatar made for family celebrations."',
+                info_kicker: "Helpful Info",
+                info_title: "Presentations, Payments & Delivery",
+                info_subtitle: "Everything you need to know to receive your Ponches Ponchelena orders in Margarita or send a gift from abroad.",
+                hl1_title: "Presentations",
+                hl1_desc: "We offer different sizes and gift options suited for every occasion:",
+                hl1_li1: "Classic 750 ml Bottle",
+                hl1_li2: "Gift Edition Bottle with ribbon/gift box",
+                hl1_li3: "Mini tasting bottles / Event favors",
+                hl1_li4: "Individual dessert slices & whole cakes",
+                hl2_title: "Payment Methods",
+                hl2_desc: "Convenient payment options whether you are in Venezuela or sending a gift from abroad:",
+                hl2_li2: "Venezuelan Bank Transfer",
+                hl2_li3: "Cash / USD ($)",
+                hl2_li4: "Zelle (confirm availability via WhatsApp)",
+                hl3_title: "Delivery & Pickup",
+                hl3_desc: "Prepared fresh to order to guarantee peak flavor and quality:",
+                hl3_li1: "Coordinated pickup in Pampatar",
+                hl3_li2: "Delivery service across Margarita Island",
+                hl3_li3: "Surprise gift deliveries for birthdays & celebrations",
+                hl3_li4: "Catering orders for family gatherings & events",
+                footer_desc: "Artisanal Ponche Crema, Homemade Desserts, and Home-Cooked Menu prepared with love in Pampatar, Margarita Island, Venezuela.",
+                footer_links_title: "Explore",
+                footer_contact_title: "Direct Contact",
+                footer_rights: "All rights reserved.",
+                footer_made: "Crafted with love in Pampatar, Margarita 🇻🇪",
+                add_btn: "Add to order",
+                consult_price: "Ask price on WhatsApp",
+                toast_added: "Added to your order",
+                toast_empty_warn: "Add at least one item to build your WhatsApp order."
+            }
+        };
+
+        // Product Catalog Data (Inspired directly by @poncheponchelena IG bio, highlights & posts)
+        const products = [
+            // Ponche Crema Artesanal
+            {
+                id: 'ponche-clasico',
+                category: 'ponche',
+                emoji: '🍾',
+                badge_es: 'Favorito de la Casa',
+                badge_en: 'House Favorite',
+                name_es: 'Ponche Crema Artesanal — Botella Clásica 750ml',
+                name_en: 'Artisanal Ponche Crema — Classic 750ml Bottle',
+                desc_es: 'Nuestra receta tradicional venezolana, cremosa y equilibrada, elaborada artesanalmente en lotes pequeños por Elsa Bonilla.',
+                desc_en: 'Our traditional Venezuelan recipe, velvety and balanced, handcrafted in small batches by Elsa Bonilla.',
+                options_es: ['Botella 750 ml', '1 Litro'],
+                options_en: ['750 ml Bottle', '1 Liter']
+            },
+            {
+                id: 'ponche-regalo',
+                category: 'ponche',
+                emoji: '🎁',
+                badge_es: 'El Mejor Regalo',
+                badge_en: 'Best Gift Choice',
+                name_es: 'Ponche Crema — Edición Regalo Especial',
+                name_en: 'Ponche Crema — Special Gift Edition',
+                desc_es: 'Presentación decorada con lazo o empaque transparente de lujo, ideal para cumpleaños, agradecimientos y celebraciones navideñas.',
+                desc_en: 'Decorated presentation with ribbon or luxury clear gift box, ideal for birthdays, thank-you gifts, and holiday celebrations.',
+                options_es: ['Caja transparente + lazo', 'Con tarjeta personalizada'],
+                options_en: ['Clear gift box + ribbon', 'With custom gift card']
+            },
+            {
+                id: 'ponche-mini',
+                category: 'ponche',
+                emoji: '🥂',
+                badge_es: 'Eventos & Detalles',
+                badge_en: 'Events & Favors',
+                name_es: 'Ponche Crema — Mini / Degustación',
+                name_en: 'Ponche Crema — Mini / Tasting Size',
+                desc_es: 'Presentación individual perfecta para probar nuestro sabor artesanal, compartir en reuniones o regalar como recuerdo.',
+                desc_en: 'Individual bottle size perfect for tasting our artisanal recipe, sharing at gatherings, or gifting as party favors.',
+                options_es: ['Individual (250ml / 375ml)', 'Pack para eventos'],
+                options_en: ['Single (250ml / 375ml)', 'Event Pack']
+            },
+
+            // Postres Caseros
+            {
+                id: 'postre-cheesecake',
+                category: 'postres',
+                emoji: '🍰',
+                badge_es: 'Más Pedido',
+                badge_en: 'Most Ordered',
+                name_es: 'Cheesecake de Frutos Rojos',
+                name_en: 'Berry Cheesecake',
+                desc_es: 'Base crujiente de galleta, crema suave de queso y cobertura artesanal de frutos rojos con borde decorado.',
+                desc_en: 'Crunchy biscuit crust, smooth cream cheese filling, and homemade red berry glaze with piped cream border.',
+                options_es: ['Porción individual', 'Torta completa por encargo'],
+                options_en: ['Individual slice', 'Whole cake to order']
+            },
+            {
+                id: 'postre-limon',
+                category: 'postres',
+                emoji: '🍋',
+                badge_es: 'Refrescante',
+                badge_en: 'Refreshing',
+                name_es: 'Pie de Limón Artesanal',
+                name_en: 'Homemade Key Lime Pie',
+                desc_es: 'El equilibrio perfecto entre dulce y cítrico con ralladura fresca de limón margariteño y base dorada.',
+                desc_en: 'The ideal balance of sweet and tangy topped with fresh lime zest over a golden baked crust.',
+                options_es: ['Porción individual', 'Pie completo por encargo'],
+                options_en: ['Individual slice', 'Whole pie to order']
+            },
+            {
+                id: 'postre-quesillo',
+                category: 'postres',
+                emoji: '🍮',
+                badge_es: 'Clásico Venezolano',
+                badge_en: 'Venezuelan Classic',
+                name_es: 'Quesillo Casero & Torta de la Casa',
+                name_en: 'Traditional Quesillo & House Cake',
+                desc_es: 'Cremoso quesillo venezolano bañado en caramelo dorado o torta casera esponjosa hecha al momento.',
+                desc_en: 'Silky Venezuelan caramel flan (quesillo) or moist homemade cake baked fresh to order.',
+                options_es: ['Quesillo completo', 'Porción / Bandeja'],
+                options_en: ['Whole Quesillo', 'Slice / Tray']
+            },
+            {
+                id: 'postre-combo',
+                category: 'postres',
+                emoji: '🧁',
+                badge_es: 'Trío Dulce',
+                badge_en: 'Sweet Trio',
+                name_es: 'Combo Degustación de Postres',
+                name_en: 'Dessert Tasting Combo Box',
+                desc_es: 'Bandeja surtida con tres porciones variadas (Cheesecake de frutos rojos, Pie de limón y dulce de la casa).',
+                desc_en: 'Assorted tasting tray with three generous slices (Berry Cheesecake, Key Lime Pie, and house specialty).',
+                options_es: ['Bandeja 3 sabores', 'Bandeja personalizada'],
+                options_en: ['3-Flavor Tasting Tray', 'Custom Assorted Tray']
+            },
+
+            // Menú Casero
+            {
+                id: 'menu-pure',
+                category: 'menu',
+                emoji: '🥔',
+                badge_es: 'Favorito Casero',
+                badge_en: 'Savory Favorite',
+                name_es: 'Puré de Papa Gratinado con Tocineta',
+                name_en: 'Loaded Mashed Potatoes with Crispy Bacon',
+                desc_es: 'Cremoso puré casero coronado con trocitos crujientes de tocineta dorada, ideal como acompañante o plato reconfortante.',
+                desc_en: 'Velvety homemade mashed potatoes topped with crispy golden bacon bits—comfort food at its best.',
+                options_es: ['Porción individual', 'Bandeja familiar'],
+                options_en: ['Individual portion', 'Family-size tray']
+            },
+            {
+                id: 'menu-pasticho',
+                category: 'menu',
+                emoji: '🍝',
+                badge_es: 'Por Encargo',
+                badge_en: 'Made to Order',
+                name_es: 'Pasticho / Bandejas Caseras por Encargo',
+                name_en: 'Venezuelan Pasticho & Savory Trays',
+                desc_es: 'Preparaciones saladas tradicionales con sazón casero para tus almuerzos familiares o reuniones en Pampatar.',
+                desc_en: 'Traditional home-cooked savory dishes and lasagna trays for family lunches or gatherings in Pampatar.',
+                options_es: ['Porción personal', 'Bandeja para compartir'],
+                options_en: ['Single portion', 'Sharing party tray']
+            },
+            {
+                id: 'menu-dia',
+                category: 'menu',
+                emoji: '🍲',
+                badge_es: 'Sazón de Elsa',
+                badge_en: "Elsa's Kitchen",
+                name_es: 'Menú Casero del Día / Encargo Especial',
+                name_en: 'Daily Home-Cooked Special / Custom Dish',
+                desc_es: 'Consulta nuestras opciones caseras disponibles hoy o encarga tu plato favorito con anticipación.',
+                desc_en: 'Ask about today’s freshly cooked homemade options or schedule your favorite dish in advance.',
+                options_es: ['Consultar menú de hoy', 'Encargo para fecha especial'],
+                options_en: ["Ask today's menu", 'Schedule for special date']
+            }
+        ];
+
+        // Render Products Grid
+        function renderProducts() {
+            const grid = document.getElementById('productGrid');
+            const filtered = activeCategory === 'all' 
+                ? products 
+                : products.filter(p => p.category === activeCategory);
+
+            grid.innerHTML = filtered.map(product => {
+                const name = currentLang === 'es' ? product.name_es : product.name_en;
+                const desc = currentLang === 'es' ? product.desc_es : product.desc_en;
+                const badge = currentLang === 'es' ? product.badge_es : product.badge_en;
+                const options = currentLang === 'es' ? product.options_es : product.options_en;
+                const addBtnText = translations[currentLang].add_btn;
+                const consultText = translations[currentLang].consult_price;
+
+                return `
+                    <div class="bg-white rounded-3xl p-6 shadow-md border border-amberGold/30 flex flex-col justify-between card-hover">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="w-12 h-12 rounded-2xl bg-cream flex items-center justify-center text-2xl border border-amberGold/30">
+                                    ${product.emoji}
+                                </span>
+                                <span class="px-3 py-1 rounded-full bg-burgundy/10 text-burgundy text-[11px] font-bold uppercase tracking-wide">
+                                    ${badge}
+                                </span>
+                            </div>
+
+                            <h3 class="font-serif text-xl font-bold text-espresso leading-snug mb-2">${name}</h3>
+                            <p class="text-xs sm:text-sm text-espressoLight leading-relaxed mb-4">${desc}</p>
+                        </div>
+
+                        <div class="space-y-3 pt-3 border-t border-amberGold/20">
+                            <!-- Presentation / Size Selector -->
+                            <div>
+                                <select id="opt-${product.id}" aria-label="Presentación"
+                                    class="w-full px-3 py-2 rounded-xl bg-ivory border border-amberGold/40 text-xs font-medium text-espresso focus:outline-none focus:border-burgundy">
+                                    ${options.map(opt => `<option value="${opt}">${opt}</option>`).join('')}
+                                </select>
+                            </div>
+
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-xs font-semibold text-amberGold flex items-center gap-1">
+                                    <i class="fa-brands fa-whatsapp"></i> ${consultText}
+                                </span>
+                                <button onclick="addToCart('${product.id}')"
+                                    class="inline-flex items-center gap-1.5 bg-burgundy hover:bg-burgundyDark text-ivory text-xs font-bold px-4 py-2.5 rounded-full shadow transition-all cursor-pointer">
+                                    <i class="fa-solid fa-plus"></i>
+                                    <span>${addBtnText}</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Filter Category Tabs
+        function filterCategory(category) {
+            activeCategory = category;
+            document.querySelectorAll('.category-tab').forEach(btn => {
+                btn.classList.remove('bg-burgundy', 'text-ivory', 'shadow');
+                btn.classList.add('bg-white', 'text-espresso', 'border', 'border-amberGold/40');
+            });
+            const activeBtn = document.getElementById(`tab-${category}`);
+            activeBtn.classList.remove('bg-white', 'text-espresso', 'border', 'border-amberGold/40');
+            activeBtn.classList.add('bg-burgundy', 'text-ivory', 'shadow');
+            renderProducts();
+        }
+
+        // Add item to order builder
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            const selectEl = document.getElementById(`opt-${productId}`);
+            const selectedOption = selectEl ? selectEl.value : '';
+
+            const existingIndex = cart.findIndex(item => item.id === productId && item.option === selectedOption);
+            if (existingIndex > -1) {
+                cart[existingIndex].qty += 1;
+            } else {
+                cart.push({
+                    id: productId,
+                    name_es: product.name_es,
+                    name_en: product.name_en,
+                    emoji: product.emoji,
+                    option: selectedOption,
+                    qty: 1
+                });
+            }
+
+            updateCartUI();
+            const itemName = currentLang === 'es' ? product.name_es : product.name_en;
+            showToast(`${product.emoji} ${translations[currentLang].toast_added}: ${itemName}`);
+        }
+
+        // Change quantity in cart
+        function updateQty(index, delta) {
+            if (!cart[index]) return;
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        // Clear all items
+        function clearCart() {
+            cart = [];
+            updateCartUI();
+        }
+
+        // Render Cart UI
+        function updateCartUI() {
+            const container = document.getElementById('cartItemsContainer');
+            const countBadge = document.getElementById('headerCartCount');
+            const clearBtn = document.getElementById('clearCartBtn');
+
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            countBadge.textContent = totalItems;
+
+            if (cart.length === 0) {
+                clearBtn.classList.add('hidden');
+                container.innerHTML = `
+                    <div class="text-center py-6 px-3 bg-ivory rounded-2xl border border-dashed border-amberGold/50">
+                        <p class="text-2xl mb-2">✨</p>
+                        <p class="text-sm font-medium text-espresso">${translations[currentLang].cart_empty_title}</p>
+                        <p class="text-xs text-espressoLight mt-1">${translations[currentLang].cart_empty_desc}</p>
+                    </div>
+                `;
+                return;
+            }
+
+            clearBtn.classList.remove('hidden');
+            container.innerHTML = cart.map((item, idx) => {
+                const displayName = currentLang === 'es' ? item.name_es : item.name_en;
+                return `
+                    <div class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-ivory border border-amberGold/30">
+                        <div class="min-w-0 flex-1">
+                            <p class="text-xs sm:text-sm font-bold text-espresso truncate">${item.emoji} ${displayName}</p>
+                            <p class="text-[11px] text-burgundy font-medium">${item.option}</p>
+                        </div>
+                        <div class="flex items-center gap-2 shrink-0">
+                            <button onclick="updateQty(${idx}, -1)" aria-label="Disminuir"
+                                class="w-7 h-7 rounded-full bg-white border border-amberGold/50 text-espresso hover:bg-burgundy hover:text-ivory flex items-center justify-center text-xs font-bold transition-colors cursor-pointer">
+                                -
+                            </button>
+                            <span class="text-xs font-bold w-4 text-center">${item.qty}</span>
+                            <button onclick="updateQty(${idx}, 1)" aria-label="Aumentar"
+                                class="w-7 h-7 rounded-full bg-white border border-amberGold/50 text-espresso hover:bg-burgundy hover:text-ivory flex items-center justify-center text-xs font-bold transition-colors cursor-pointer">
+                                +
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Generate Pre-Filled WhatsApp Message and Open wa.me/584149955234
+        function sendOrderToWhatsApp() {
+            const phone = '584149955234';
+            const customerName = document.getElementById('customerName').value.trim();
+            const zoneSelect = document.getElementById('deliveryZone');
+            const deliveryZone = zoneSelect.options[zoneSelect.selectedIndex].text;
+            const notes = document.getElementById('orderNotes').value.trim();
+
+            if (cart.length === 0 && !notes) {
+                showToast(translations[currentLang].toast_empty_warn);
+                return;
+            }
+
+            let messageLines = [];
+            if (currentLang === 'es') {
+                messageLines.push(`¡Hola Elsa! 👋 Vengo de la web de *Ponches Ponchelena* y me gustaría realizar el siguiente pedido:`);
+                if (customerName) messageLines.push(`👤 *Nombre:* ${customerName}`);
+                messageLines.push('');
+                if (cart.length > 0) {
+                    messageLines.push(`🛍️ *Detalle del Pedido:*`);
+                    cart.forEach(item => {
+                        messageLines.push(`• ${item.qty}x ${item.name_es} (${item.option})`);
+                    });
+                }
+                messageLines.push('');
+                messageLines.push(`📍 *Entrega / Zona:* ${deliveryZone}`);
+                if (notes) messageLines.push(`📝 *Notas especiales:* ${notes}`);
+                messageLines.push('');
+                messageLines.push(`¿Me podrías confirmar disponibilidad, precios y datos de pago? ¡Gracias! ✨`);
+            } else {
+                messageLines.push(`Hello Elsa! 👋 I'm visiting from the *Ponches Ponchelena* website and would like to place an order:`);
+                if (customerName) messageLines.push(`👤 *Name:* ${customerName}`);
+                messageLines.push('');
+                if (cart.length > 0) {
+                    messageLines.push(`🛍️ *Order Details:*`);
+                    cart.forEach(item => {
+                        messageLines.push(`• ${item.qty}x ${item.name_en} (${item.option})`);
+                    });
+                }
+                messageLines.push('');
+                messageLines.push(`📍 *Delivery / Pickup:* ${deliveryZone}`);
+                if (notes) messageLines.push(`📝 *Special Notes:* ${notes}`);
+                messageLines.push('');
+                messageLines.push(`Could you please confirm availability, total price, and payment options? Thank you! ✨`);
+            }
+
+            const encodedText = encodeURIComponent(messageLines.join('\n'));
+            const whatsappUrl = `https://wa.me/${phone}?text=${encodedText}`;
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        // Bilingual Language Toggle (ES <-> EN)
+        function toggleLanguage() {
+            currentLang = currentLang === 'es' ? 'en' : 'es';
+            document.documentElement.lang = currentLang;
+            document.getElementById('langLabel').textContent = currentLang === 'es' ? 'ES / EN' : 'EN / ES';
+
+            // Update all elements with data-i18n attribute
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[currentLang][key]) {
+                    el.innerHTML = translations[currentLang][key];
+                }
+            });
+
+            // Re-render dynamic products and cart items
+            renderProducts();
+            updateCartUI();
+        }
+
+        // Mobile Navigation Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Scroll smoothly to Order Builder
+        function scrollToOrder() {
+            const target = document.getElementById('orderBuilder');
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Custom Toast Notification (replaces alert)
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById('toastNotification');
+            const textEl = document.getElementById('toastMessage');
+            textEl.textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 3000);
+        }
+
+        // Initial Render on Page Load
+        window.addEventListener('DOMContentLoaded', () => {
+            renderProducts();
+            updateCartUI();
+        });
+    </script>
+</body>
+</html>
